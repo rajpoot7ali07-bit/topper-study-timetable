@@ -1,0 +1,188 @@
+Food photographs
+================
+
+Every image in this folder is a real photograph, found through the Openverse
+index (mostly Wikimedia Commons, a few from Flickr) and cropped locally to
+640x480. Each image is used under its Creative Commons licence; each entry
+lists the food it illustrates, the licence, the photographer and the page
+the photo came from.
+
+almonds.jpg  -  Almond Nuts
+    CC by-sa 3.0 · Mullookkaaran · https://commons.wikimedia.org/w/index.php?curid=26518838
+
+apple.jpg  -  Green and red apples reflection on glass
+    CC cc0 1.0 · Picdrome Public Domain Pictures · https://www.flickr.com/photos/65798313@N06/6404975957
+
+banana-smoothie.jpg  -  Banana Smoothie
+    CC cc0 1.0 · Ourlibrary · https://commons.wikimedia.org/w/index.php?curid=172660689
+
+banana.jpg  -  Jalgaon Banana Bunch closeup
+    CC cc0 1.0 · Amol Pandharkar · https://commons.wikimedia.org/w/index.php?curid=180825343
+
+beef.jpg  -  Beef steak (11888070325)
+    CC by-sa 2.0 · pelican from Tokyo, Japan · https://commons.wikimedia.org/w/index.php?curid=77827825
+
+bread.jpg  -  Brot Bread Pain
+    CC by 2.0 · Benediktv · https://www.flickr.com/photos/32008746@N00/3777221861
+
+carrot.jpg  -  Korean-style carrot
+    CC by-sa 4.0 · Off-shell · https://commons.wikimedia.org/w/index.php?curid=41503052
+
+chana.jpg  -  File:Ordinary chickpeas in a ceramic bowl.jpg
+    CC by-sa 4.0 · AlixSaz · https://commons.wikimedia.org/w/index.php?curid=54071586
+
+chicken.jpg  -  Tandoori Chicken 01
+    CC by 2.0 · andrusdevelopment · https://commons.wikimedia.org/w/index.php?curid=164461611
+
+coffee-instant.jpg  -  Instant coffee
+    CC by-sa 2.5 · Editor at Large · https://commons.wikimedia.org/w/index.php?curid=1981596
+
+coffee-milk.jpg  -  Coffee-with-Milk 72966-480x360 (5000424612)
+    CC by 2.0 · Emilian Robert Vicol from Com. Balanesti, Romania · https://commons.wikimedia.org/w/index.php?curid=38382756
+
+coffee.jpg  -  Black coffee with sugar - Evan Swigart
+    CC by 2.0 · Evan Swigart from Chicago, USA · https://commons.wikimedia.org/w/index.php?curid=11770123
+
+cooking-oil.jpg  -  Ghee Unsalted Butter
+    CC by 2.0 · ljguitar · https://www.flickr.com/photos/75218757@N00/5413983507
+
+cucumber.jpg  -  Cucumbers
+    CC by 2.0 · Jim, the Photographer · https://www.flickr.com/photos/72744295@N00/4791969700
+
+daal.jpg  -  Tarka dal (1248298366)
+    CC by 2.0 · rovingI · https://commons.wikimedia.org/w/index.php?curid=87474999
+
+dates.jpg  -  Dry Dates fruits 01
+    CC by-sa 4.0 · Friday musa · https://commons.wikimedia.org/w/index.php?curid=163392725
+
+egg.jpg  -  Boiled Egg - Crossection
+    CC by-sa 2.0 · Ramesh NG · https://commons.wikimedia.org/w/index.php?curid=15816997
+
+fish.jpg  -  Fried fish 001
+    CC cc0 1.0 · Ocdp · https://commons.wikimedia.org/w/index.php?curid=109093735
+
+guava.jpg  -  Guava fruit
+    CC by 3.0 · Amada44 · https://commons.wikimedia.org/w/index.php?curid=12723362
+
+lassi.jpg  -  Lassi, Fat free yogurt shake
+    CC by 2.0 · Swami Stream · https://www.flickr.com/photos/21063397@N00/440401976
+
+lobia.jpg  -  Nigeria Porridge Cowpea(Beans)
+    CC by-sa 4.0 · Vickyblue77 · https://commons.wikimedia.org/w/index.php?curid=169180299
+
+mango.jpg  -  Low hanging ripe and unripe Mango fruits
+    CC by-sa 4.0 · OtuNwachinemere · https://commons.wikimedia.org/w/index.php?curid=132038262
+
+milk.jpg  -  Two Glasses of Milk (52633675771)
+    CC cc0 1.0 · Alabama Extension · https://commons.wikimedia.org/w/index.php?curid=165947227
+
+mixed-nuts.jpg  -  Mixed nuts small white3
+    CC by-sa 3.0 · User:Melchoir · https://commons.wikimedia.org/w/index.php?curid=839895
+
+mixedveg.jpg  -  Mixed vegetables with chicken 01
+    CC by-sa 4.0 · FBenjr123 · https://commons.wikimedia.org/w/index.php?curid=115073151
+
+oats.jpg  -  raisin oatmeal mix in a bowl
+    CC by 2.0 · PersonalCreations.com · https://www.flickr.com/photos/127294011@N07/15257103036
+
+olive-oil.jpg  -  HK 西環 Sai Ying Pun supermarket goods Filippo Berio n Borges Olive oil bottles August 2021 SS2
+    CC by-sa 4.0 · LAUICKWUIR loopwourawoe 01 · https://commons.wikimedia.org/w/index.php?curid=114876658
+
+orange.jpg  -  Oranges
+    CC by 2.0 · ~kajsa~ · https://www.flickr.com/photos/92499343@N00/2288241903
+
+paneer.jpg  -  Paneer Tikka (2172840954)
+    CC by 2.0 · Jamie from Toronto, ON · https://commons.wikimedia.org/w/index.php?curid=83131345
+
+pasta.jpg  -  italian pasta
+    CC by 2.0 · CyboRoZ · https://www.flickr.com/photos/50235987@N00/230403389
+
+peanut-butter.jpg  -  2020-03-24 20 57 22 An open jar of Skippy Creamy Peanut Butter in the Dulles section of Sterling, Loudoun County, Virginia
+    CC by-sa 4.0 · Famartin · https://commons.wikimedia.org/w/index.php?curid=88534331
+
+peanuts.jpg  -  Peanuts
+    CC by-sa 3.0 · unknown photographer · https://commons.wikimedia.org/w/index.php?curid=646164
+
+potato.jpg  -  Boiled potato - Massachusetts
+    CC cc0 1.0 · Daderot · https://commons.wikimedia.org/w/index.php?curid=131020217
+
+raisins.jpg  -  Raisins 2
+    CC by-sa 3.0 · Abhinav619 · https://commons.wikimedia.org/w/index.php?curid=17543177
+
+rajma.jpg  -  Rajma.
+    CC cc0 1.0 · Miansari66 · https://commons.wikimedia.org/w/index.php?curid=24727937
+
+rice.jpg  -  Steamed rice in bowl 01
+    CC cc0 1.0 · Anna Frodesiak · https://commons.wikimedia.org/w/index.php?curid=15599710
+
+roti.jpg  -  Roti with Beans and Curd
+    CC by-sa 4.0 · SnapMeUp · https://commons.wikimedia.org/w/index.php?curid=55913891
+
+spinach.jpg  -  SpinachLeavesandStems
+    CC by 2.0 · Ideas in Food · https://www.flickr.com/photos/80458620@N06/8363527381
+
+sweet-potato.jpg  -  Sweet potato salad
+    CC by-sa 4.0 · Canbel · https://commons.wikimedia.org/w/index.php?curid=58206083
+
+tomato.jpg  -  Ripe tomatoes
+    CC by-sa 4.0 · Geems04 · https://commons.wikimedia.org/w/index.php?curid=133818202
+
+veg-curry.jpg  -  Vegetables Curry - Kolkata 2011-02-26 1748
+    CC by 3.0 · Biswarup Ganguly · https://commons.wikimedia.org/w/index.php?curid=13943055
+
+walnuts.jpg  -  Walnuts - whole and open with halved kernel
+    CC by-sa 4.0 · Ivar Leidus · https://commons.wikimedia.org/w/index.php?curid=98723321
+
+water.jpg  -  Glass of water splash
+    CC by-sa 4.0 · Aman Sachan · https://commons.wikimedia.org/w/index.php?curid=59945536
+
+yogurt.jpg  -  Yogurt layers with fruit in tall personalized glasses raspberries blueberries strawberries in bowls on table (16380437271)
+    CC by 2.0 · Personal Creations · https://commons.wikimedia.org/w/index.php?curid=148028744
+
+Foods added in the expanded food library (all cropped locally to 640x480)
+=========================================================================
+
+beet.jpg  -  Beetroot from the allotment
+    by-sa 2.0 · LoopZilla · https://www.flickr.com/photos/24987280@N00/180030867
+
+biryani.jpg  -  Chicken Biryani with boiled egg.
+    cc0 1.0 · Yam B Chhetri · https://wordpress.org/photos/photo/683656d69a/
+
+black-chana.jpg  -  Kala chana chat (black pea chat)
+    by-sa 4.0 · SamunderSinghBohriya · https://commons.wikimedia.org/w/index.php?curid=40745098
+
+chips.jpg  -  Maui potato chips
+    by-sa 2.0 · stu_spivack · https://www.flickr.com/photos/35034346243@N01/3954324
+
+daal-general.jpg  -  Dal Tadka 01
+    by-sa 2.0 · askmir · https://www.flickr.com/photos/24517459@N00/36779549481
+
+figs.jpg  -  dried figs
+    by 2.0 · Charkrem · https://www.flickr.com/photos/10069023@N00/3536568993
+
+momos.jpg  -  Steamed Momos - KOLKATA
+    by-sa 4.0 · TAPAS KUMAR HALDER · https://commons.wikimedia.org/w/index.php?curid=144720603
+
+onion.jpg  -  Red onions (cross-sections)
+    by 2.0 · darwin Bell · https://commons.wikimedia.org/w/index.php?curid=15798520
+
+pistachios.jpg  -  Free shelled pistachio nuts bowl
+    cc0 1.0 · rawpixel · https://www.rawpixel.com/image/5917367/image-public-domain-plant-fruit
+
+pizza.jpg  -  Blondie's pepperoni pizza slice
+    by-sa 3.0 · BrokenSphere · https://commons.wikimedia.org/w/index.php?curid=8557016
+
+samosas.jpg  -  Samosa
+    by-sa 2.0 · kkalyan · https://www.flickr.com/photos/35581095@N00/3048032066
+
+tea.jpg  -  End of the afternoon tea
+    by-sa 4.0 · Muntaha Maryum · https://commons.wikimedia.org/w/index.php?curid=145165232
+
+white-chana.jpg  -  White chickpeas pile
+    cc0 1.0 · Bigul Malayi · https://wordpress.org/photos/photo/535692749b/
+
+zinger-burger.jpg  -  Crispy Chicken Burger & French Fry Set
+    by-sa 4.0 · Miyuki Meakawa · https://commons.wikimedia.org/w/index.php?curid=102987880
+
+zinger-shawarma.jpg  -  Handmade Chicken Shawarma Wrap - Lavash
+    cc0 1.0 · Andy Li · https://commons.wikimedia.org/w/index.php?curid=130489661

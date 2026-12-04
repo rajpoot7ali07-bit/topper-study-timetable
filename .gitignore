@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tmp/
+.freebuff/
+.vite-dev.log
+dev.log
+dev.pid
+preview.log
+.env
+.env.*
+!.env.example
+_backup_before_claude_2026-12-01/
